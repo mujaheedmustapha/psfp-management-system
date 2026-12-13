@@ -1,0 +1,25 @@
+# Configuration and sensitive files
+/config/
+
+# Database backups
+/database/
+*.sql
+
+# Uploaded files and personal documents
+/uploads/
+
+# Environment files
+.env
+.env.*
+
+# Temporary and log files
+*.log
+*.tmp
+
+# Windows files
+Thumbs.db
+.DS_Store
+
+# Admin setup files
+/create_admin.php
+/assets/images/uploads/

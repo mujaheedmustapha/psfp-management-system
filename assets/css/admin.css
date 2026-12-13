@@ -1,0 +1,278 @@
+/* =====================================================
+   PSFP ADMIN DASHBOARD CSS
+   Part 1 - Layout & Sidebar
+   ===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background:#f4f6f9;
+    color:#333;
+}
+
+/* Wrapper */
+
+.wrapper{
+    display:flex;
+    width:100%;
+    min-height:100vh;
+}
+
+/* ===========================
+   Sidebar
+=========================== */
+
+.sidebar{
+
+    width:260px;
+
+    background:#0b6b3a;
+
+    color:#fff;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    height:100vh;
+
+    overflow-y:auto;
+
+    transition:.3s;
+
+    box-shadow:3px 0 12px rgba(0,0,0,.15);
+
+}
+
+/* Logo */
+
+.logo{
+
+    text-align:center;
+
+    padding:25px 15px;
+
+    border-bottom:1px solid rgba(255,255,255,.15);
+
+}
+
+.logo img{
+
+    width:90px;
+
+    height:90px;
+
+    object-fit:contain;
+
+    margin-bottom:10px;
+
+}
+
+.logo h3{
+
+    font-size:30px;
+
+    color:#fff;
+
+    margin-bottom:5px;
+
+}
+
+.logo p{
+
+    color:#ddd;
+
+    font-size:14px;
+
+}
+
+/* Menu */
+
+.sidebar ul{
+
+    list-style:none;
+
+    padding:15px 0;
+
+}
+
+.sidebar ul li{
+
+    width:100%;
+
+}
+
+.sidebar ul li a{
+
+    display:block;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    padding:15px 25px;
+
+    transition:.3s;
+
+    font-size:16px;
+
+}
+
+.sidebar ul li a i{
+
+    width:25px;
+
+}
+
+.sidebar ul li a:hover{
+
+    background:#0f8248;
+
+    padding-left:35px;
+
+}
+
+.sidebar ul li.active a{
+
+    background:#ffffff;
+
+    color:#0b6b3a;
+
+    font-weight:bold;
+
+    border-left:5px solid gold;
+
+}
+
+/* ===========================
+   Main Content
+=========================== */
+
+.main{
+
+    margin-left:260px;
+
+    width:calc(100% - 260px);
+
+    min-height:100vh;
+
+}
+
+/* ===========================
+   Topbar
+=========================== */
+
+.topbar{
+
+    height:70px;
+
+    background:#fff;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 25px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+
+}
+
+.topbar h4{
+
+    margin:0;
+
+    color:#0b6b3a;
+
+    font-weight:700;
+
+}
+
+.topbar .admin{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-weight:600;
+
+}
+
+.topbar .admin i{
+
+    font-size:30px;
+
+    color:#0b6b3a;
+
+}
+
+/* ===========================
+   Content Area
+=========================== */
+
+.content{
+
+    padding:25px;
+
+}
+
+/* Responsive */
+
+@media(max-width:991px){
+
+.sidebar{
+
+    width:220px;
+
+}
+
+.main{
+
+    margin-left:220px;
+
+    width:calc(100% - 220px);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.sidebar{
+
+    left:-260px;
+
+}
+
+.sidebar.active{
+
+    left:0;
+
+}
+
+.main{
+
+    margin-left:0;
+
+    width:100%;
+
+}
+
+.topbar{
+
+    padding:0 15px;
+
+}
+
+}
